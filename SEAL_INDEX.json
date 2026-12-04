@@ -1,0 +1,16 @@
+{
+ "seals": {
+  "e256-canonical-index-2026-11-25": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/e256-canonical-index-2026-11-25/",
+   "decision_id": "fd_a6c2929c543643c1b40ca8a6",
+   "ip_flagged": 0,
+   "merkle_root": "6e7544126238defe47def5b8e2970776308ca3d54c29f573db9e937cc536abbd",
+   "seal_label": "OMEGA-000000207",
+   "seal_number": 207,
+   "sealed_at": "2026-11-25T11:53:57Z",
+   "verdict": "ALLOWED",
+   "verifier": "verify_e256_offline.py: exit 0 \u00b7 {\"schema\": \"cain42.e256.verify.v1\", \"checks\": 12, \"passed\": 12, \"failed\": [], \"verdict\": \"CANONICAL_INDEX\", \"totals\": {\"evolutions\": 16, \"seals\": 16, \"allowed\":"
+  }
+ }
+}
